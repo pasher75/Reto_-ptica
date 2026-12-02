@@ -21,18 +21,18 @@ OPTICS = {
 }
 
 GLASS = {
-    "t_glass1_mm": 2.1039,
-    "t_pvb_mm": 0.9964,
-    "t_glass2_mm": 1.6177,
-    "A_glass": 1.513,
-    "B_glass": 0.0038,
+    "t_glass1_mm": 2.07,
+    "t_pvb_mm": 1.02,
+    "t_glass2_mm": 1.6,
+    "A_glass": 1.4735,
+    "B_glass": 0.004,
     "A_pvb": 1.4735,
     "B_pvb": 0.004,
-    "R1_mm": np.inf,
-    "R2_mm": np.inf,
-    "R3_mm": np.inf,
-    "R4_mm": np.inf,
-    "tilt_deg": 15.0,
+    "R1_mm": 4150,
+    "R2_mm": 4150,
+    "R3_mm": 4150,
+    "R4_mm": 4150,
+    "tilt_deg": 0.0,
     "z_glass_mm": -30.0,
     "z_image_mm": 2.3,
 }
